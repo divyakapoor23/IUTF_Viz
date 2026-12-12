@@ -6,7 +6,7 @@ This project describes how hourly rainfall relates to traffic flow in eight citi
 
 [![Static preview of the Plotly dashboard](docs/dashboard-preview.png)](https://colab.research.google.com/github/divyakapoor23/IUTF_Viz/blob/main/FinalProjectIUTF.ipynb)
 
-This snapshot shows three of the dashboard charts from a saved run. Open the linked notebook in Colab and start the Dash app to explore all five charts and use the interactive filters.
+This screenshot shows all five charts in the notebook's Dash app. Open the linked notebook in Colab and run **My Web App** to use the interactive filters.
 
 ## Public dashboard (independent of Colab)
 
@@ -27,7 +27,7 @@ want to publish updated analysis results.
 
 1. Open [FinalProjectIUTF.ipynb in Google Colab](https://colab.research.google.com/github/divyakapoor23/IUTF_Viz/blob/main/FinalProjectIUTF.ipynb). Sign in and connect a runtime.
 2. Run **Install notebook dependencies**, then run the notebook in order through **Run and validate the analysis**. The loader streams the 1.92 GB public CSV and keeps the eight selected cities in memory. Allow time for the download and analysis.
-3. Run **My Web App**, then **Open the dashboard**. In Colab, open the new-tab link generated for the active runtime. Keep the notebook open and connected. In local Jupyter, click the localhost link shown by the cell.
+3. Run **My Web App**. In Colab, the dashboard appears in the cell output, with a link to open it in a full browser tab. Keep the notebook open and connected. In local Jupyter, use the localhost link shown by the cell.
 
 The default `DATA_SOURCE = 'google_cloud'` reads the same public CSV as the original notebook. The data load needs internet access and uses no spreadsheet credentials or data upload. [Google Cloud Storage CSV](https://storage.googleapis.com/bucket-quickstart-iutfdataset/all_cities_combined.csv) · [Project1.ipynb](https://github.com/divyakapoor23/IUTF_Viz/blob/main/Project1.ipynb)
 
