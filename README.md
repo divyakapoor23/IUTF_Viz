@@ -61,6 +61,10 @@ Events use a fixed sensor panel and hold out the event window when computing the
 
 The optional raw-Parquet mode and full-city audit require separate local source folders; they are not used in the default Colab workflow.
 
+## AI and Version Control Assistance
+
+I designed, coded and ran the IUTF Visualization pipeline and Plotly dashboard myself. I have used Version control (GitHub Copilot). When pushes to GitHub were rejected, I used GitHub Copilot to diagnose the problem and run the commands to resolve it, including force-pushing my local branch. Copilot was used only for Git operations, not for writing the pipeline or dashboard code.
+
 ## Walkthrough
 
 **Stream recording link: to be added by the author.** The required face-camera walkthrough and Stream sharing verification must be completed after running the notebook with current data.
